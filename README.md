@@ -1,16 +1,21 @@
-## Hi there 👋
+## 👋 Olá, eu sou o Felipe Dias
 
-<!--
-**notch675/notch675** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Python | Estudante de Cibersegurança  
+🚀 Trabalhando em projetos de automação, bots e pentest
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python, JavaScript, Node.js
+- MongoDB, MySQL
+- Docker, Git, GitHub
+- HTML/CSS
+
+### 📊 Estatísticas
+
+![Seu nome GitHub stats](https://github-readme-stats.vercel.app/api?username=notch675&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=notch675&layout=compact&theme=tokyonight)
+
+---
+
+📫 **Contato:** [notchend675@gmail.com](mailto:notchend675@gmail.com)
